@@ -1,5 +1,57 @@
 [
   {
+    "category": "スポーツ",
+    "title": "大谷翔平の記録的活躍とスポーツ界の経済動向",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcUlMeWhrcnBjUnM2TmFSQzllblVCb0lpWWd5X2Z0MXlfRldCMkNvbkhldXgzTmlpWmZzRkRhWmx6U3Rfb3lEbkZmNzFEcjI1cVloTUhpM1JlNlVtM29JU0ZB?oc=5",
+    "importance": "B",
+    "summary": [
+      "大谷翔平選手がアスリート長者番付の球界最高額を更新するなど、世界的な経済的価値が改めて示されています。",
+      "国内外においてMLB人気が高まる一方、国内プロ野球のファン層の変化やサッカーとの人気比較が議論されています。",
+      "アメリカにおけるスポーツ人気の勢力図の変化など、スポーツビジネス全体の構図に注目が集まっています。"
+    ],
+    "date": "2026-12-23 18:41",
+    "id": "lVtM29JU0ZB%3Foc%3D5"
+  },
+  {
+    "category": "株・経済",
+    "title": "米景気懸念と中東情勢を受けた日本株の動向と見通し",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVk01UXplT0tsMzBaNHdvSzY5dWNSOEk0VjBtLWpFQlFzc1FLM05JYnd3MHlkZXdkemNHNGhuc3FEVzQyeFBqaVpZdUFvSm9maGJPNFVtU2hQa0t5VFZZaUFJR25WWWZBb0xfQUJzS1FtRllpYURhd0JhSzRtdnM4a01HMW5MZw?oc=5",
+    "importance": "S",
+    "summary": [
+      "米景気の減速懸念や円高、中東情勢の緊迫化を背景に、日経平均株価が急落する場面が見られています。",
+      "スタグフレーションへの警戒感が強まる中、企業業績や内需・外需セクターの選別が重要視されています。",
+      "不透明感がありつつも、中長期的な日本株の見通しについて様々なシナリオが提示されています。"
+    ],
+    "date": "2026-12-23 18:41",
+    "id": "4a01HMW5MZw%3Foc%3D5"
+  },
+  {
+    "category": "マーケティング",
+    "title": "AI時代のブランド戦略と新たな広告展開の課題",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bHlaNmdNWklkVUdUQVJvd0V4d3JkMG1kbVBPMDVXWERzdVg2QWE2UkFHbF9EMFJaSXQ1cjVHT3J4bEdkSzhQR3BTRVJfOGR5Z3NRajNtQjdKT3lETkExNHZlSmZ4UQ?oc=5",
+    "importance": "A",
+    "summary": [
+      "AI広告の活用が進む一方で、ブランド毀損のリスクに関する学術的指摘や議論がなされています。",
+      "ChatGPT広告経由の訪問者における新規顧客の割合が高く、新たな集客経路として注目されています。",
+      "AI時代における「ブランディングの誤解」や、企業の一貫したブランド表現の重要性が問われています。"
+    ],
+    "date": "2026-12-23 18:41",
+    "id": "xNHZlSmZ4UQ%3Foc%3D5"
+  },
+  {
+    "category": "AI・テック",
+    "title": "次世代LLMの動向とトランスフォーマーの限界",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVBvQjN5enZORVVaZjdVZU40TDE3UFRTTTIyODVXODJtM3pmWm5PU1NveTR6SXRHWVJqaW9MZVJzY1FKOEdJWXZEZnJoYTU4Z3QzSURvTHZ5aFVoRWZBY2FlaF9ZOVRfYm9YbEVfT1dmNmpDNnBIQnlwak9hVlBhQXhOSmhnN3N5bEFfSFVMVGw2MHYwUTBIZXVwSQ?oc=5",
+    "importance": "S",
+    "summary": [
+      "生成AIの中核技術であるトランスフォーマーの限界と次世代アプローチが議論されています。",
+      "GPT-5のローンチ失敗など、AIブームが転換期を迎え企業での成果創出に課題が生じています。",
+      "国産AIによる小型化や日本語特化など、ChatGPTとは異なる独自の戦略が模索されています。"
+    ],
+    "date": "2026-12-23 18:41",
+    "id": "wUTBIZXVwSQ%3Foc%3D5"
+  },
+  {
     "category": "世界情勢",
     "title": "トランプ関税や資源争奪戦など、地政学リスクがより不確実な世界へ",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wQldGNm1LYWlsTmxaLVQ2RlNOb0tsX2hpWk5ZenpDWXAxT0lEckxScE1GU2owMDE0UTA5cTM4Nl9UZWRObFQ2NzlwOHhyeVVfb093Sm13?oc=5",
@@ -3846,57 +3898,5 @@
     ],
     "date": "2026-11-09 20:07",
     "id": "V2RDcDBIbnc%3Foc%3D5"
-  },
-  {
-    "category": "世界情勢",
-    "title": "「第3次世界大戦は始まったか」BBC編集長が語る2025年の国際情勢の不確実性",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12R0RaUFZoeFN1M3FUVzlkaTkwZmVYSkpwVlY3UUdfM051cjZCdGRZMVlFQkxSN0g4c3h1NjVkbVUtbF9WTHBYT0owcVFkTnREbnNMdTR3bFRPV1UzTmZDTE5QQUxsZEU?oc=5",
-    "importance": "S",
-    "summary": [
-      "ニューヨーク・タイムズのコラムが「第3次世界大戦は既に始まっているか」と問いかけ、現在の国際情勢の深刻な緊張状態を指摘。",
-      "BBC世界情勢編集長が2025年を「これまで見たことのない年」と評し、予測不可能な事態が多発する可能性を示唆。",
-      "企業は地政学的リスクを最優先課題として捉え、サプライチェーン、投資、市場戦略において厳重な警戒と柔軟な対応が求められる。"
-    ],
-    "date": "2026-11-09 20:07",
-    "id": "TE5QQUxsZEU%3Foc%3D5"
-  },
-  {
-    "category": "世界企業情勢",
-    "title": "「国家VS巨大IT企業」米国で反独占訴訟が相次ぐ背景：プラットフォーム経済の転換点",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82RFRBekNBZHY3THJlQWZEOVR1NWdTdVl2czhnVi10NExIN3U4cTdmM0JnbDFZVVRYV0tUMGQ2WkNJRXZwT3dEa2VkOW9oMzFGM2t6UGN3ZnNKTmpmN25KRm1WZXhmelJlNllyZUtnMVVvajhKd01SYkF3NGVIN2s?oc=5",
-    "importance": "S",
-    "summary": [
-      "米国で巨大IT企業に対する反独占訴訟が相次ぎ、市場支配力の過度な集中への懸念が顕在化。",
-      "国家による規制強化の動きは、プラットフォームビジネスモデルのあり方や競争環境に大きな変革を迫る。",
-      "企業は、倫理的ガバナンスと公平な競争を意識した事業運営への転換が不可欠となる。"
-    ],
-    "date": "2026-11-09 20:07",
-    "id": "YkF3NGVIN2s%3Foc%3D5"
-  },
-  {
-    "category": "日本企業",
-    "title": "TSMCの巨額投資から読み解く「日本ビジネス」の真の狙い：半導体サプライチェーン強化",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IOFg3cVlHa0JacEhobWc4MVAwUG1iRWNLakdWTHlwQnlZSVpPbUpiR09jd1FjeE9zM04zMHJ5eXQ4VnhuNzkzUVRmVXg?oc=5",
-    "importance": "S",
-    "summary": [
-      "TSMCが熊本に第2工場への巨額投資を決定し、トヨタやソニーとの緊密な関係から日本ビジネスの真の狙いを分析。",
-      "これは日本の半導体サプライチェーン強化と、国内産業の競争力向上に大きく貢献する戦略的動き。",
-      "半導体製造の国内回帰は、経済安全保障の観点からも極めて重要であり、関連産業に大きな影響を与える。"
-    ],
-    "date": "2026-11-09 20:07",
-    "id": "NzkzUVRmVXg%3Foc%3D5"
-  },
-  {
-    "category": "株・経済",
-    "title": "野村證券予測：2026年末日経平均55,000円がメインシナリオ",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZaHNpYnhLWEItb1M4OFZOdTNWZGxicUc5SEE2enVsQ0ZhSVdwMjYxSmwtajV1WEVhQ0ZkQVltTlU4bVFxU1FIT2tzMjZteDFMajQSUFpUd0dPOUNjemRn?oc=5",
-    "importance": "S",
-    "summary": [
-      "野村證券のストラテジストが2026年の日本株見通しを解説し、日経平均株価が年末に55,000円に達するシナリオを提示。",
-      "この市場予測は企業の設備投資や採用計画など、広範なビジネス活動に影響を与える可能性を持つ。",
-      "企業は変動する市場環境に対応するため、複数のシナリオを想定した柔軟な経営戦略を準備すべきである。"
-    ],
-    "date": "2026-11-09 20:07",
-    "id": "0dPOUNjemRn%3Foc%3D5"
   }
 ]
